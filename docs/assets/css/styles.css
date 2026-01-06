@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: linear-gradient(135deg, #8B4513 0%, #CD853F 50%, #D2691E 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #2C1810;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background: #FFF8DC;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    position: relative;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Welcome Screen */
+.welcome-content {
+    text-align: center;
+}
+
+.title {
+    font-size: 3.5em;
+    color: #8B4513;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+    font-size: 1.3em;
+    color: #654321;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #CD853F 0%, #D2691E 100%);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+    font-family: inherit;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 69, 19, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Quiz Screen */
+.quiz-header {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #E6D5B8;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #CD853F 0%, #D2691E 100%);
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+.progress-text {
+    text-align: center;
+    color: #654321;
+    font-size: 0.9em;
+}
+
+.quiz-content {
+    min-height: 400px;
+}
+
+.scene-title {
+    font-size: 2em;
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.scene-framework {
+    font-size: 0.9em;
+    color: #A0522D;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.scene-text {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #2C1810;
+    margin-bottom: 30px;
+}
+
+.scene-image-container {
+    width: 100%;
+    margin: 20px 0;
+    text-align: center;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scene-image {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    object-fit: contain;
+    display: block;
+}
+
+.scene-image:not([src]), .scene-image[src=""] {
+    display: none;
+}
+
+.choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.choice-btn {
+    background: white;
+    border: 3px solid #CD853F;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+    font-size: 1.1em;
+    color: #2C1810;
+    font-family: inherit;
+}
+
+.choice-btn:hover {
+    background: #FFF8DC;
+    border-color: #D2691E;
+    transform: translateX(5px);
+    box-shadow: 0 4px 10px rgba(139, 69, 19, 0.2);
+}
+
+.choice-btn:active {
+    transform: translateX(2px);
+}
+
+/* Explanation Container */
+.explanation-container {
+    margin-top: 30px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.explanation-content {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 3px solid #CD853F;
+    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.2);
+}
+
+.explanation-text {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #2C1810;
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #654321;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Results Screen */
+.results-content {
+    text-align: center;
+}
+
+.results-title {
+    font-size: 2.5em;
+    color: #8B4513;
+    margin-bottom: 30px;
+}
+
+.score-display {
+    margin: 40px 0;
+}
+
+.score-circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #CD853F 0%, #D2691E 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+}
+
+.score-value {
+    font-size: 3em;
+    font-weight: bold;
+    color: white;
+}
+
+.score-label {
+    font-size: 1.2em;
+    color: #FFF8DC;
+    margin-top: 5px;
+}
+
+.meter-container {
+    margin: 40px 0;
+}
+
+.meter {
+    width: 100%;
+    height: 30px;
+    background: #E6D5B8;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.meter-needle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #CD853F 0%, #D2691E 100%);
+    border-radius: 15px;
+    width: 0%;
+    transition: width 0.8s ease;
+}
+
+.meter-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #654321;
+}
+
+.result-tier {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+    border: 3px solid #CD853F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tier-image-container {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.tier-image {
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    object-fit: contain;
+}
+
+.tier-content {
+    text-align: center;
+    width: 100%;
+}
+
+.tier-title {
+    font-size: 2em;
+    color: #8B4513;
+    margin-bottom: 15px;
+}
+
+.tier-description {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #2C1810;
+    margin-bottom: 10px;
+}
+
+.tier-range {
+    font-size: 1em;
+    color: #A0522D;
+    font-style: italic;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .title {
+        font-size: 2.5em;
+    }
+
+    .scene-title {
+        font-size: 1.5em;
+    }
+
+    .score-circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    .score-value {
+        font-size: 2em;
+    }
+}
+

@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "title": "The Balkanometer",
+    "description": "A day-in-the-life quiz that reveals how Balkan you truly are.",
+    "version": "1.1"
+  },
+  "settings": {
+    "points_per_correct": 2,
+    "points_per_neutral": 1,
+    "points_per_wrong": 0,
+    "max_scenes": 8
+  },
+  "scenes": [
+    {
+      "id": "scene_1_taxi",
+      "title": "Taxi Driver Talk",
+      "framework": "Listening to the Air — Communicating Across Cultures",
+      "text": "You slide into the taxi. Before you even shut the door, the driver begins telling you about politics, his neighbor, and his mother's stuffed peppers. He offers you coffee from a tiny cup near the gear shift. What do you do?",
+      "image": "assets/images/scene_1.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Decline — you don't drink from strangers.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Accept and join the conversation like it's a family reunion.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "Put in headphones and hope he stops talking.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation": "In the Balkans, silence is suspicious. Small talk is not “small” — it's the social glue.A taxi ride is not transportation — it's a welcome ritual, a philosophy lecture, and sometimes a therapy session."
+    },
+    {
+      "id": "scene_2_feedback",
+      "title": "Feedback, But Make It Balkan",
+      "framework": "The Many Faces of Polite — Evaluating Feedback",
+      "text": "You show your colleague a report and ask for their opinion. They say 'It's… not bad. Just fix a few small things.' However, their smile worries you. What does that really mean?",
+      "image": "assets/images/scene_2.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Oh nice! Almost perfect.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Ask them for exact edits so nothing gets lost.",
+          "points": 1
+        },
+        {
+          "id": "C",
+          "text": "Prepare emotionally, physically, and spiritually to redo the entire report.",
+          "points": 2
+        }
+      ],
+      "correct_choice": "C",
+      "Explenation": "Balkan politeness is an Olympic sport.'Not bad' = 'I dont want to hurt your feelings in public.' 'A few small things' = 'Everything must change, but I will never say that directly.'"
+
+    },
+    {
+      "id": "scene_3_idea",
+      "title": "The Big Idea Comes First",
+      "framework": "Why vs. How — Persuasion",
+      "text": "You're presenting a structured, data-driven proposal. After two slides, someone interrupts: 'Yes but WHY are we doing this? Can you skip to the part where it helps us?' What do you do?",
+      "image": "assets/images/scene_3.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Stick to the data — logic is universal.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Skip to the vision, the purpose, the story.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "Hand out charts and hope people read them.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation": "In the Balkans, persuasion flows from emotion, story, and big-picture meaning.We want to feel inspired before we hear the details. Show usefulness, not frameworks."
+    },
+    {
+      "id": "scene_4_boss",
+      "title": "The Boss’s Help",
+      "framework": "Respect & Hierarchy — How Much Respect Do You Want?",
+      "text": "The branch director walks in unannounced. He pats your shoulder and says: 'Hello, the new guy, right? I heard of your little problem. Don’t worry — I will arrange it for you.' What do you do?",
+      "image": "assets/images/scene_4.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Respond casually: 'Cool man, thanks.'",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Give a respectful nod and say: 'Thank you very much.'",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "Ask him, 'So… what exactly are you going to do?'",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation":"In the Balkans, when a senior says they’ll handle something, it means “Relax, I’ve got this.” A respectful nod and “Thank you” shows you understand hierarchy and don’t need to question their authority."
+
+    },
+    {
+      "id": "scene_5_cousin",
+      "title": "The Cousin Shortcut",
+      "framework": "Decision-Making — Big D or Little d",
+      "text": "A document is stuck and the deadline is soon. Someone says: 'No stress — my cousin knows someone in the ministry. We’ll fix it.' What does that mean?",
+      "image": "assets/images/scene_5.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "That's corruption!",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "That's how things really work here — having connections.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "That they just want to check up on their cousin.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation":"In the Balkans, it’s not just what you know, but who do you know. Connections aren’t a shortcut — they’re the actual road."
+    },
+    {
+      "id": "scene_6_lunch",
+      "title": "The Lunch Feast of Friendship",
+      "framework": "Trust — Head or Heart",
+      "text": "A quick business lunch becomes a feast. You're full, but your colleagues insist: 'Eat, eat, you're too skinny!' What do you do?",
+      "image": "assets/images/scene_6.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Stop after one plate.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Eat a bit more to show appreciation.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "Say you're dieting.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation":"A meal is not food — it’s affection. Saying “no” to seconds can feel like rejection.Balkan hospitality is a force of nature: intense, generous, unstoppable. Trust is built plate by plate."
+    },
+    {
+      "id": "scene_7_disagree",
+      "title": "The Art of Balkan Disagreeing",
+      "framework": "Disagreeing Productively — The Needle, Not the Knife",
+      "text": "In a meeting, someone proposes an idea that makes no sense. People talk loudly, passionately. You think a fight is starting — but 10 minutes later they're laughing and hugging. What happened?",
+      "image": "assets/images/scene_7.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A full emotional meltdown.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "Just another Tuesday — that's a productive disagreement.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "Group therapy session.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation":"Disagreement is expressive, not aggressive. Volume doesn't mean anger; it means people care."
+    },
+    {
+      "id": "scene_8_afterwork",
+      "title": "The Afterwork Meeting",
+      "framework": "Time Culture — How Late Is Late",
+      "text": "You and colleagues agreed to meet at 20:00. You arrive at 20:00 sharp, but no one is there. Everyone shows up after 20:30. What did you do wrong?",
+      "image": "assets/images/scene_8.png",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nothing, I'm punctual.",
+          "points": 0
+        },
+        {
+          "id": "B",
+          "text": "I should’ve come at 20:30 — Balkan time.",
+          "points": 2
+        },
+        {
+          "id": "C",
+          "text": "I should've texted first to ask if 20:00 means 20:00.",
+          "points": 1
+        }
+      ],
+      "correct_choice": "B",
+      "Explenation":"In the Balkans, time is flexible — people value presence more than precision. You’re not late until someone’s angry."
+    }
+  ],
+  "results": [
+    {
+      "id": "tier_1",
+      "title": "The Confused Tourist",
+      "range": "0–37%",
+      "description": "You tried hard, but the Balkans left you dizzy. Maybe start with coffee and small talk next time.",
+      "avatar": "assets/images/tier_1.png"
+    },
+    {
+      "id": "tier_2",
+      "title": "The Coffee Diplomat",
+      "range": "38–69%",
+      "description": "You can read the air and survive most lunches. With a few more jokes you'll blend right in.",
+      "avatar": "assets/images/tier_2.png"
+    },
+    {
+      "id": "tier_3",
+      "title": "The Balkan Soul",
+      "range": "70–100%",
+      "description": "You laugh loud, eat plenty, and know three cousins who can fix anything. You're not just surviving — you're thriving.",
+      "avatar": "assets/images/tier_3.png"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Balkanometer</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=1.1">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <h1 class="title">The Balkanometer</h1>
+                <p class="subtitle">A day-in-the-life quiz that reveals how Balkan you truly are.</p>
+                <button id="start-btn" class="btn-primary">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <p class="progress-text"><span id="current-question">1</span> / <span id="total-questions">8</span></p>
+            </div>
+
+            <div class="quiz-content">
+                <h2 id="scene-title" class="scene-title"></h2>
+                <p id="scene-framework" class="scene-framework"></p>
+                <p id="scene-text" class="scene-text"></p>
+                <div class="scene-image-container">
+                    <img id="scene-image" class="scene-image" src="" alt="">
+                </div>
+                
+            </div>
+            <div id="choices-container" class="choices-container">
+            </div>
+            <div id="explanation-container" class="explanation-container" style="display: none;">
+                <div class="explanation-content">
+                    <p id="explanation-text" class="explanation-text"></p>
+                    <button id="continue-btn" class="btn-primary">Continue</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h1 class="results-title">Your Balkanometer Score</h1>
+                
+                <div class="score-display">
+                    <div class="score-circle">
+                        <div class="score-value" id="score-percentage">0%</div>
+                        <div class="score-label">Balkan</div>
+                    </div>
+                </div>
+
+                <div class="meter-container">
+                    <div class="meter">
+                        <div class="meter-needle" id="meter-needle"></div>
+                        <div class="meter-labels">
+                            <!-- <span class="meter-label-left">Lost Tourist</span>
+                            <span class="meter-label-right">Almost Local</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-tier" id="result-tier">
+                    <div class="tier-image-container">
+                        <img id="tier-image" class="tier-image" src="" alt="Tier Image">
+                    </div>
+                    <div class="tier-content">
+                        <h2 id="tier-title" class="tier-title"></h2>
+                        <p id="tier-description" class="tier-description"></p>
+                        <p id="tier-range" class="tier-range"></p>
+                    </div>
+                </div>
+
+                <button id="restart-btn" class="btn-primary">Take Quiz Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js?v=1.2"></script>
+</body>
+</html>
+
